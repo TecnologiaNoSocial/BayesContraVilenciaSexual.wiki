@@ -4,3 +4,5 @@ Cabe resaltar que este projeto não pertence de forma alguma ao LarSantaMonica, 
 
 
 A proposta deste projeto é coletar dados junto a ONGs qu elidam com a Violência Sexual, em especial de crianças e adolescentes do sexo feminino, visando cruzar tais dados de forma a gerar informação em propol da transparência e contribuir bilateralmente, ou seja informar a sociedade sobre seu trabalho e qual resultado tem sido obtido, e no sentido oposto a sociedade poder contribuir das diversas formas, fornecendo mais informação como denuncias e também apoiando a ONG financeiramente.
+
+[Clique aqui para editar e adicionar suas dúvidas e contribuições sobre o Projeto](ComoOProjetoFunciona)
